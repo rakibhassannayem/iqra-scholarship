@@ -17,6 +17,6 @@ ALTER TABLE "scholarships" ADD COLUMN "exam_date" varchar(100);--> statement-bre
 ALTER TABLE "scholarships" ADD COLUMN "exam_time" varchar(100);--> statement-breakpoint
 ALTER TABLE "scholarships" ADD COLUMN "exam_start_time" varchar(100);--> statement-breakpoint
 ALTER TABLE "scholarships" ADD COLUMN "exam_end_time" varchar(100);--> statement-breakpoint
-ALTER TABLE "scholarship_grants" DROP COLUMN "award_amount";--> statement-breakpoint
+ALTER TABLE "scholarship_grants" DROP COLUMN IF EXISTS "award_amount";--> statement-breakpoint
 ALTER TABLE "scholarships" DROP COLUMN "start_date";--> statement-breakpoint
 ALTER TABLE "scholarships" DROP COLUMN "amount";
